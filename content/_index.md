@@ -29,7 +29,7 @@ My thoughts and learnings about:<br />
 -->
 
 
-📑[Cheat Sheets]({{< ref "/posts/cheatsheets" >}}) | 🏅[Trainings and Certifications]({{< ref "/posts/training" >}}) |📈[Productivity]({{< ref "/categories/productivity" >}})
+📑[Cheat Sheets]({{< ref "/posts/cheatsheets" >}}) | 🏅[Trainings and Certifications]({{< ref "/posts/training" >}}) |📈[Productivity]({{< ref "/categories/productivity" >}})<br /><br />
 🧑🏻‍🔬[Homelab]({{< ref "/categories/homelab/" >}})
 
 
